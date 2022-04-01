@@ -1,5 +1,7 @@
 # 4/1 开放黑客松临时会议 - 开源摘星计划
 
+## 参会者：庄表伟、刘天栋、王俊波、水歌、李明康（小明）、郭浩赟、丁止戈
+
 ## Progress (进度)
 1. 开源摘星计划之高校行介绍 @Ted
 https://hackathon.kaiyuanshe.cn/#activity?name=weopenstar
